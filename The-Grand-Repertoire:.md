@@ -5,3 +5,5 @@ https://github.com/PseudoResonance/Pixy2JavaAPI
 https://github.com/rgb-robotics/Robot-Prism-2020/projects/1
 
 https://www.chiefdelphi.com/t/pixy-camera-multiple-x-values-from-reflective-tape-strips-serial-communication/158708
+
+https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:hooking_up_pixy2_to_roborio
