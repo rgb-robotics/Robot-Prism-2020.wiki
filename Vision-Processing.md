@@ -4,6 +4,8 @@
 
 * https://www.chiefdelphi.com/t/a-step-by-step-run-through-of-frc-vision-processing/341012
 
+* http://firstinspires-shanghai.org/guide/technical-guide/Vision_Processing.pdf
+
 ## JETSON Coprocessor and Infrastructure:
 
 * https://robotpy.readthedocs.io/projects/cscore/en/stable/
