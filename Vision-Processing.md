@@ -8,6 +8,8 @@
 
 * https://robotpy.readthedocs.io/projects/cscore/en/stable/
 
+* https://elinux.org/Jetson/FRC_Setup
+
 ## Initial Vision Processing:
 
 * https://github.com/ligerbots/VisionServer (Sample Code)
