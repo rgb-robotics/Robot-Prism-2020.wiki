@@ -9,3 +9,5 @@ https://www.chiefdelphi.com/t/pixy-camera-multiple-x-values-from-reflective-tape
 https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:hooking_up_pixy2_to_roborio
 
 https://pdocs.kauailabs.com/vmx-pi/
+
+https://robotpy.readthedocs.io/projects/cscore/en/stable/
