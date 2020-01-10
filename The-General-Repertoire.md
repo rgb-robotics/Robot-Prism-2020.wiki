@@ -8,12 +8,3 @@ https://www.chiefdelphi.com/t/pixy-camera-multiple-x-values-from-reflective-tape
 
 https://docs.pixycam.com/wiki/doku.php?id=wiki:v2:hooking_up_pixy2_to_roborio
 
-https://pdocs.kauailabs.com/vmx-pi/
-
-https://robotpy.readthedocs.io/projects/cscore/en/stable/
-
-https://www.chiefdelphi.com/t/a-step-by-step-run-through-of-frc-vision-processing/341012
-
-https://github.com/Team254/FRC-2016-Public
-
-https://github.com/ligerbots/VisionServer
