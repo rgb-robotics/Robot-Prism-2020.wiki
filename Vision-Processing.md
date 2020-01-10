@@ -12,6 +12,8 @@
 
 * https://elinux.org/Jetson/FRC_Setup
 
+* https://docs.wpilib.org/en/latest/docs/software/vision-processing/raspberry-pi/using-a-coprocessor-for-vision-processing.html
+
 ## Initial Vision Processing:
 
 * https://github.com/ligerbots/VisionServer (Sample Code)
