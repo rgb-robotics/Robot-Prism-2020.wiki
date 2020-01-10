@@ -2,24 +2,24 @@
 
 ## General:
 
-https://www.chiefdelphi.com/t/a-step-by-step-run-through-of-frc-vision-processing/341012
+* https://www.chiefdelphi.com/t/a-step-by-step-run-through-of-frc-vision-processing/341012
 
 ## JETSON Coprocessor and Infrastructure:
 
-https://robotpy.readthedocs.io/projects/cscore/en/stable/
+* https://robotpy.readthedocs.io/projects/cscore/en/stable/
 
 ## Initial Vision Processing:
 
-https://github.com/ligerbots/VisionServer (Sample Code)
+* https://github.com/ligerbots/VisionServer (Sample Code)
 
 ## 3D Reconstruction and Mathematics
 
-https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html
+* https://opencv-python-tutroals.readthedocs.io/en/latest/py_tutorials/py_calib3d/py_calibration/py_calibration.html
 
-https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html
+* https://docs.opencv.org/2.4/modules/calib3d/doc/camera_calibration_and_3d_reconstruction.html
 
 ## Sample Codes:
 
-https://github.com/Team254/FRC-2016-Public
+* https://github.com/Team254/FRC-2016-Public
 
-https://github.com/ligerbots/VisionServer
+* https://github.com/ligerbots/VisionServer
