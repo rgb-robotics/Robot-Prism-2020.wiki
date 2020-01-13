@@ -18,6 +18,8 @@
 
 * https://github.com/ligerbots/VisionServer (Sample Code)
 
+* https://github.com/dusty-nv/jetson-inference
+
 ## 3D Reconstruction and Mathematics
 
 * https://stackoverflow.com/questions/8499984/how-to-undistort-points-in-camera-shot-coordinates-and-obtain-corresponding-undi
