@@ -14,11 +14,13 @@
 
 * https://docs.wpilib.org/en/latest/docs/software/vision-processing/raspberry-pi/using-a-coprocessor-for-vision-processing.html
 
+* https://github.com/JetsonFRC/JetsonDemo
+
+* https://github.com/dusty-nv/jetson-inference
+
 ## Initial Vision Processing:
 
 * https://github.com/ligerbots/VisionServer (Sample Code)
-
-* https://github.com/dusty-nv/jetson-inference
 
 ## 3D Reconstruction and Mathematics
 
