@@ -16,6 +16,8 @@
 
 * https://github.com/JetsonFRC/JetsonDemo
 
+* https://github.com/wpilibsuite/VisionBuildSamples/releases
+
 * https://github.com/dusty-nv/jetson-inference
 
 ## Initial Vision Processing:
